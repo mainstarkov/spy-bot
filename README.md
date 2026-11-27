@@ -40,3 +40,14 @@ sudo journalctl -u truespy -n 50
 ```
 
 Сервис запускается без прав root, перезапускается после сбоя и хранит комнаты в `/var/lib/truespy`. Токен и состояние игры не нужно добавлять в Git.
+
+## Демо и адрес запуска
+
+[Открыть GitHub Pages](https://mainstarkov.github.io/spy-bot/).
+
+Входящих HTTP-портов нет. Бот подключается к Telegram.
+
+```sh
+go build -trimpath -o truespy .
+BOT_TOKEN=ваш_токен ./truespy
+```

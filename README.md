@@ -1,5 +1,7 @@
 # 🕵️ Шпион для Telegram
 
+**[Открыть чат бота](https://mainstarkov.github.io/telegram-preview/?demo=spy)**
+
 Групповая игра на Go для 3–12 человек. Роли и голосование идут в приватных сообщениях, обсуждение — в группе.
 
 [Открыть демо](https://mainstarkov.github.io/spy-bot/)
